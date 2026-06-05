@@ -1,0 +1,9 @@
+# What we need to install (copy and paste this list):
+fastapi
+uvicorn
+python-dotenv
+PyPDF2
+sentence-transformers
+numpy
+google-generativeai
+python-multipart
